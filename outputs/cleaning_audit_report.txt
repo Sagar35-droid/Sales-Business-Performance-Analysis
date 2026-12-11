@@ -1,0 +1,10 @@
+=== DATA CLEANING & ETL AUDIT REPORT ===
+Raw rows ingested         : 5,045
+Duplicates removed        : 45
+Invalid dates removed     : 0
+Invalid qty/sales removed : 11
+Customer names imputed    : 15
+Postal codes imputed      : 35
+Final clean rows          : 4,989
+SQLite DB path            : C:\Users\sp339\OneDrive\Desktop\my project\Sales_Business_Performance_Analysis\database\sales_analytics.db
+Power BI Star Schema dir  : C:\Users\sp339\OneDrive\Desktop\my project\Sales_Business_Performance_Analysis\data\powerbi
