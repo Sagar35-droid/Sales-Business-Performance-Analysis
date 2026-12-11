@@ -1,0 +1,2 @@
+total_orders,unique_customers,total_units_sold,total_revenue,total_cost,total_profit,overall_profit_margin_pct,avg_order_value,avg_discount_pct,loss_making_orders,loss_order_rate_pct
+4989,615,14208,5265365.44,4614160.87,635514.84,12.07,1055.39,10.32,750,15.03
