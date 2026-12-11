@@ -1,0 +1,5 @@
+discount_tier,order_count,avg_discount_pct,total_sales,total_profit,profit_margin_pct,loss_orders,loss_rate_pct
+1. No Discount (0%),1778,0.0,2171662.45,444485.36,20.47,0,0.0
+2. Low (1-10%),1607,7.89,1763702.74,249527.49,14.15,106,6.6
+3. Medium (11-20%),1026,17.5,910688.79,39800.91,4.37,195,19.01
+4. High (>20%),578,36.07,419311.46,-98298.92,-23.44,449,77.68

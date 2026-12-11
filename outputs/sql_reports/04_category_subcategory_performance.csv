@@ -1,0 +1,15 @@
+category,sub_category,orders,units_sold,total_sales,total_profit,margin_pct,revenue_share_pct,rank_in_category
+Technology,Laptops,601,1747,1755256.43,295109.09,16.81,33.34,1
+Technology,Smartphones,547,1530,1117855.02,144499.17,12.93,21.23,2
+Furniture,Conference Tables,258,732,591061.08,-24070.07,-4.07,11.23,1
+Furniture,Standing Desks,282,801,393224.02,28159.99,7.16,7.47,2
+Furniture,Office Chairs,526,1531,350225.78,40447.3,11.55,6.65,3
+Technology,Monitors,287,831,307406.04,49862.89,16.22,5.84,3
+Technology,Printers,255,748,245514.65,23426.41,9.54,4.66,4
+Furniture,Bookcases,288,814,187734.0,-8341.71,-4.44,3.57,4
+Technology,Accessories,593,1701,175348.49,44942.54,25.63,3.33,5
+Office Supplies,Art Supplies,294,816,47416.03,13771.39,29.04,0.9,1
+Office Supplies,Storage,253,736,35754.39,8692.44,24.31,0.68,2
+Office Supplies,Paper & Stationery,288,780,29245.14,9158.87,31.32,0.56,3
+Office Supplies,Binders,256,688,17281.22,5794.83,33.53,0.33,4
+Office Supplies,Fasteners,261,753,12043.15,4061.7,33.73,0.23,5

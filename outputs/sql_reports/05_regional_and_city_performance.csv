@@ -1,0 +1,13 @@
+region,state,city,orders,total_sales,total_profit,profit_margin_pct,avg_order_value
+West,Washington,Seattle,550,620842.91,72006.9,11.6,1128.81
+West,California,San Francisco,494,535485.81,73446.47,13.72,1083.98
+East,Massachusetts,Boston,482,525939.36,57825.85,10.99,1091.16
+East,Pennsylvania,Philadelphia,486,521836.29,63212.85,12.11,1073.74
+West,California,Los Angeles,530,507053.56,63623.95,12.55,956.7
+East,New York,New York City,433,467059.97,55324.37,11.85,1078.66
+Central,Illinois,Chicago,384,422128.6,54417.53,12.89,1099.29
+Central,Texas,Dallas,391,388301.93,45221.41,11.65,993.1
+Central,Texas,Austin,389,369111.33,47796.86,12.95,948.87
+South,Georgia,Atlanta,281,309681.03,36656.81,11.84,1102.07
+South,North Carolina,Charlotte,285,302302.7,28670.12,9.48,1060.71
+South,Florida,Miami,284,295621.95,37311.72,12.62,1040.92

@@ -1,0 +1,11 @@
+product_id,product_name,category,sub_category,units_sold,total_sales,total_profit,margin_pct
+PRD-1002,AeroSlim 14 Business Notebook,Technology,Laptops,905,1017203.3,181705.48,17.86
+PRD-1001,ProBook 15 Ultra Laptop,Technology,Laptops,842,738053.13,113403.61,15.37
+PRD-1004,Pulse Pro Max Phone,Technology,Smartphones,802,635721.81,78399.65,12.33
+PRD-1003,Nova X12 5G Smartphone,Technology,Smartphones,728,482133.21,66099.52,13.71
+PRD-1005,UltraView 27 4K Monitor,Technology,Monitors,831,307406.04,49862.89,16.22
+PRD-1007,ThunderDock USB-C Hub,Technology,Accessories,876,113176.91,28432.25,25.12
+PRD-1011,FlexiHeight Standing Desk,Furniture,Standing Desks,801,393224.02,28159.99,7.16
+PRD-1009,ErgoMesh Executive Chair,Furniture,Office Chairs,738,210265.5,25261.7,12.01
+PRD-1008,LaserJet Pro Office Printer,Technology,Printers,748,245514.65,23426.41,9.54
+PRD-1006,ErgoWave Wireless Mouse & KB,Technology,Accessories,825,62171.58,16510.29,26.56
